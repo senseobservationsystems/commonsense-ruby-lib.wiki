@@ -13,7 +13,7 @@ cl = CS::Client.new;
 cl.login('knowledge@sense-os.nl', 'Test12345')
 cl.logger = Logger.new STDOUT, level: Logger::INFO
 
-# another client, this credentials are store in ~/.acs.yml (Refer to Readme)
+# another client, this credentials are stored in ~/.cs.yml (Refer to Readme)
 ahmy = new_client 'ahmy_sf'
 
 # listing sensor
